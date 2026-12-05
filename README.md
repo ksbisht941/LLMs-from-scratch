@@ -22,13 +22,13 @@ llm-from-scratch/
 
 | # | Notebook | Book chapters | What it builds |
 |---|---|---|---|
-| 01 | `01_tokenization_and_attention` | 2–3 | Compact overview: regex and BPE tokenization, input–target pairs, `DataLoader`, embeddings, self-attention → causal → multi-head |
+| 01 | `01_build_llm_from_scratch` | 2–3 | My hands-on practice of the book's code: regex and BPE tokenization, input–target pairs, `DataLoader`, embeddings, self-attention → causal → multi-head |
 | 02 | `02_attention_mechanisms` | 2–3 | The same ground, slower and with more visuals: why divide by √d, dropout masks, multi-head attention with weight splits |
 | 03 | `03_gpt_architecture` | 4 | LayerNorm, GELU, feed-forward, shortcut connections, transformer block, the full GPT model, text generation |
 | 04 | `04_loss_and_evaluation` | 5 | Cross-entropy, perplexity, training and validation loss |
 | 05 | `05_book_qa_system` | 5–7 + RAG | **Capstone:** a full question-answering system over your books (below) |
 
-Notebooks 02–04 are cumulative: each starts with a copy of the previous one and adds a new part, so any of them runs top to bottom on its own. 01 is a condensed alternative to 02. Read whichever suits you.
+Notebooks 02–04 are cumulative: each starts with a copy of the previous one and adds a new part, so any of them runs top to bottom on its own. 01 is a separate, compact practice run through the book's chapter 2–3 code. 02 covers the same ground in more depth.
 
 ## The capstone: `05_book_qa_system`
 
